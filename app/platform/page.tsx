@@ -72,7 +72,14 @@ export default function PlatformPage() {
               and move from broken pipeline to confident release faster.
             </p>
             <div className="hero-actions">
-              <a className="btn btn-primary" href="/contact">Request Demo</a>
+              <a
+                className="btn btn-primary"
+                href="https://qa.tetraonix.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Launch Live Platform
+              </a>
               <a className="btn btn-secondary" href="/services">QA Services</a>
             </div>
             <div className="qa-media-overlay qa-image-hero-overlay">
